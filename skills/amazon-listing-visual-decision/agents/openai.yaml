@@ -1,3 +1,4 @@
 interface:
-  display_name: "Amazon Listing Visual Decision"
-  short_description: "Help with Amazon Listing Visual Decision tasks"
+  display_name: "Amazon Listing 与 A+ 图片文案及构图"
+  short_description: "Revise Amazon image copy, layouts, and brand consistency"
+  default_prompt: "用 $amazon-listing-visual-decision 基于现有卖点精简上图文案，以已确认的 Listing 对齐 A+ 配色和版式，检查构图重复，并整合成单文件 HTML。"
