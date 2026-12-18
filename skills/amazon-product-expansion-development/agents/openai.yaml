@@ -1,0 +1,4 @@
+interface:
+  display_name: "亚马逊拓品开发决策"
+  short_description: "整合竞品父子体、自有销量利润与VOC，形成可追溯的新品规格矩阵及打样验收要求"
+  default_prompt: "请使用 $amazon-product-expansion-development，结合竞品、自有经营数据与VOC，为目标产品制定首批规格、颜色、包装数量和开发验收建议。"

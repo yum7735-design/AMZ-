@@ -1,0 +1,11 @@
+interface:
+  display_name: "Lingxing MCP Operations"
+  short_description: "Safely discover and execute Lingxing ERP operations"
+  default_prompt: "Use $lingxing-mcp-operations to query Lingxing data or execute and verify an authorized business update."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "lingxing_mcp"
+      description: "Lingxing business-tool discovery, schema, execution, and approval service"
+policy:
+  allow_implicit_invocation: true

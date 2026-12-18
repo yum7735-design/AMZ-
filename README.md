@@ -10,7 +10,7 @@ Amazon 运营、广告、VOC、竞品、关键词、Listing、视频与经营复
 - `references/`：分析口径、数据源和模板说明。
 - `scripts/`：可复用的辅助脚本。
 
-当前收录 34 项自定义 Skill，包括 Amazon 广告与 B2B 分析、竞品研究、关键词资产、评论 VOC、Listing 文案与视觉策略、视频策略、周/月经营复盘等。
+本仓库收录 Amazon 广告与 B2B 分析、竞品研究、关键词资产、评论 VOC、Listing 文案与视觉策略、视频策略、周/月经营复盘等自定义 Skill。
 
 ## 安装
 
@@ -40,10 +40,13 @@ FEISHU_HOST
 
 ## 每日同步
 
-`scripts/sync-skills.ps1` 用于把 `D:\Codex\home\skills` 中已经被本仓库纳管的
-Skill 更新到 `skills/`。同步脚本不会自动添加新的 Skill 目录，也不会删除仓库文件，
-并会跳过凭据、Cookie、缓存、依赖目录和运行输出。自动任务还会在提交前检查暂存差异，
-发现疑似敏感信息时停止推送并报告。
+脚本从 `D:\Codex\home\skills` 更新现有 Skill。每日任务通过 `-IncludeNewSkills`
+补录含 `SKILL.md` 的新增 Skill，同时同步其中的文档、配置、脚本和文本模板。
+可加 `-Preview` 查看待补录清单。同步目标为 `codex-sync`。
+
+脚本跳过凭据文件、Cookie、缓存、依赖目录、运行输出及未经检查的文件类型。
+新增 Skill 的可上传文件如疑似含凭据，整个目录留待复核；已有仓库文件会保留。
+自动任务在提交前检查暂存内容，发现疑似敏感信息时停止提交和推送。
 
 ## 说明
 

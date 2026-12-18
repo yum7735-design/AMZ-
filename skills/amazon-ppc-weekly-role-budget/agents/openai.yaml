@@ -1,0 +1,7 @@
+interface:
+  display_name: "Amazon PPC 周度角色预算分析"
+  short_description: "按父子体角色、转化与利润生成周度TACOS预算报告"
+  default_prompt: "Use $amazon-ppc-weekly-role-budget to analyze this product target workbook with 30/14/7-day Lingxing data and generate the weekly parent-child PPC report."
+
+policy:
+  allow_implicit_invocation: true

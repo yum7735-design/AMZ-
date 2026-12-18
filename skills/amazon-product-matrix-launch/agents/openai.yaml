@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon新品矩阵推广方案"
+  short_description: "多ASIN新品诊断、利润与动态广告预算、内容营销及离线交付"
+  default_prompt: "使用 $amazon-product-matrix-launch，基于现有产品、成本和关键词资料制定新品推广方案，输出六大模块、独立库存模板及单文件离线HTML。"

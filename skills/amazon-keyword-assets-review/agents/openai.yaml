@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon 产品线关键词资产复盘"
+  short_description: "建立或精简产品线关键词资产，按六页Excel完成经营复盘与行动建议"
+  default_prompt: "使用 $amazon-keyword-assets-review，基于本期产品与关键词数据及上期资产快照，覆盖整条产品线所有父ASIN，输出六页Excel、变化说明和行动建议。"

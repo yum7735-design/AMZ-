@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon 类目调研"
+  short_description: "用于亚马逊新类目机会扫描、市场进入判断与跨类目研究交付"
+  default_prompt: "用 $amazon-category-research 调研指定 Amazon 站点的类目，比较市场、竞争与进入机会。"

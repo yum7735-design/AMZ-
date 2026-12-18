@@ -1,0 +1,4 @@
+interface:
+  display_name: "领星月度广告订单分析"
+  short_description: "按产品清单分析领星月度广告费、直接间接单和同父体成交结构"
+  default_prompt: "Use $lingxing-monthly-ad-order-analysis to analyze monthly Lingxing advertising and Other ASIN data for a product list."

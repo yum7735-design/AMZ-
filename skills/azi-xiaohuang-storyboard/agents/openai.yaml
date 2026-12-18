@@ -1,0 +1,4 @@
+interface:
+  display_name: "阿紫和小黄分镜制作"
+  short_description: "为阿紫和小黄后续集设计逐镜画面并打包可下载的离线分镜稿"
+  default_prompt: "使用 $azi-xiaohuang-storyboard 按现有季纲制作下一集的竖屏分镜稿，并交付可转发的图文包。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "亚马逊产品生命周期经营复盘"
+  short_description: "基于经营与市场证据复盘产品生命周期，以单文件HTML交付简报、详细证据和内嵌明细"
+  default_prompt: "使用 $amazon-product-lifecycle-review 复盘我提供的父ASIN，先检查数据完整性，再用可转发的单文件HTML交付精简汇报、详细证据、评论退货专题及可下载的数据明细，并嵌入产品图。"

@@ -1,0 +1,6 @@
+interface:
+  display_name: "飞书 CLI Agent 集成"
+  short_description: "选择、接入、治理并排查飞书 CLI 与 MCP"
+  default_prompt: "Use $feishu-cli-agent-integration to design or troubleshoot a Feishu CLI, Channel SDK, or official remote MCP integration."
+policy:
+  allow_implicit_invocation: true

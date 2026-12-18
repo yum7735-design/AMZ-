@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon PPC Parent Optimizer"
+  short_description: "Analyze and optimize parent-ASIN PPC across child products"
+  default_prompt: "Use $amazon-ppc-parent-optimizer to analyze this parent ASIN across 30, 14, and 7 days and propose safe PPC changes."

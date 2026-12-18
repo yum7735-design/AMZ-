@@ -1,0 +1,4 @@
+interface:
+  display_name: "动画与 AI 漫剧导演分镜"
+  short_description: "诊断动画短片和漫剧的剧情节奏、空间交代和镜头连续性，生成可制作分镜"
+  default_prompt: "用 $animation-storyboard 检查这集分镜的空间交代，给出补镜方案并更新我指定的交付稿。"

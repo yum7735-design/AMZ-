@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon库存清货方案分析"
+  short_description: "筛选超龄与停卖SKU，测算清货、弃置和促销止损方案"
+  default_prompt: "Use $amazon-inventory-clearance-analysis to analyze this inventory workbook and generate a concise clearance decision Excel."
